@@ -7,7 +7,6 @@ We need to answer these questions early on to determine hardware choices.
 3. **How many plants?** Also defines size of pump and number of valves.
 4. **What is the nutrient brand and name?** Defines size of nutrient concentrate reservoir and is needs agitator to keep consistent, also need to start on 
    concentration sensor. 
-
 5. **How much physical area will this distribute water and nutrients? **
  
  
